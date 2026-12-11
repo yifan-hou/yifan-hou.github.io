@@ -32,7 +32,7 @@ I am a senior research scientist at the [NVIDIA GEAR Lab](https://research.nvidi
 My work focuses on extending the capabilities and robustness of robotic manipulation. I have been approaching the problem from the following perspectives:
 * **Multi-modal imitation learning**: Incorporating force/tactile as input modalities and using compliance control as an output modality. [MCC](https://minimalist-compliance-control.github.io/), [UMI-FT](https://umi-ft.github.io/), [Dex-UMI](https://dex-umi.github.io/), [ACP](https://adaptive-compliance.github.io/)
 * **Sim2Real transfer and Reinforcement Learning**: Exploring physics safely in simulation to guide robots in the real world. [DexMachina](https://project-dexmachina.github.io/), [SimPLE](https://mcube.mit.edu/research/simPLE.html)
-* **DAgger/Post-training**: Efficiently learning of contact-rich behavior from a small amount of rich data. [MuSe](https://jadenvc.github.io/multisensory-continual-learning/), [CR-DAgger](https://compliant-residual-dagger.github.io/)
+* **DAgger/Post-training**: Efficiently learning of contact-rich behavior from a small amount of rich data. [MuSe](https://jadenvc.github.io/multisensory-continual-learning/), [CR-DAgger](https://compliant-residual-dagger.github.io/), [Dex-DAgger](https://research.nvidia.com/labs/gear/dex-dagger/)
 * **Mechanics-based sythesis and optimization**: Quantifying contact mode robustness and optimizing control for them. [Hybrid Servoing](https://arxiv.org/pdf/2011.04872pdf), [Shared Grasping](https://www.roboticsproceedings.org/rss16/p086.pdf), [Planning](https://arxiv.org/pdf/2105.14431)
 
 **How to work with me**:
